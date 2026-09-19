@@ -1,5 +1,3 @@
-# Crafting
-
 Recipes for building your own calling devices from scratch.
 
 Just made one? See [[Dyeing Snails]] to give it some color.
