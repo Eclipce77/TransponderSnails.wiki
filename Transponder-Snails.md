@@ -15,10 +15,10 @@ A handheld snail used for eavesdropping on other players' calls instead of makin
 A smaller, shorter-range version of the Black Transponder Snail. Works the same way, just with less reach.
 
 ## Portable Black Transponder Snail
-A wrist-worn version of the Baby Black Transponder Snail — see [[Curios Support|Curios-Support]]. Functions identically while equipped, just without needing a hand free.
+A wrist-worn version of the Baby Black Transponder Snail — see [[Curios Support]]. Functions identically while equipped, just without needing a hand free.
 
 ## White Transponder Snail (Block)
-A placeable block that protects nearby calls from being tapped. See [[Protecting Calls|White-Transponder-Snail]].
+A placeable block that protects nearby calls from being tapped. See [[Protecting Calls (White Transponder Snail)]].
 
 ## Wild Black Transponder Snails
 The Black Transponder Snail and Baby Black Transponder Snail also occur naturally as living creatures underwater. Picking one up gives you the same item described above.
