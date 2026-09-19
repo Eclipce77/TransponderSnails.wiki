@@ -12,7 +12,12 @@ While tapping, moving around (walking, running, even crouching) with a *held* Ad
 
 Being intentionally sneaky pays off — participants in a tapped call may get faint audio cues that something is off, and being far away from them makes those cues even harder to notice.
 
-For exact ranges by snail type, see the [[Home]] page. To stop someone from tapping your calls, see [[Protecting Calls (White Transponder Snail)]].
+Snail | Mode | Range
+-- | -- | --
+Baby Black Transponder Snail | Handheld | ~50 blocks
+Portable Black Transponder Snail | Worn (Curios) | ~50 blocks
+Adult Black Transponder Snail | Held | ~75 blocks (breaks if you move)
+Adult Black Transponder Snail | Placed, wired | 100–400 blocks (scales with Lightning Rods)
 
 ---
 
