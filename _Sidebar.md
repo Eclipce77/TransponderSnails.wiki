@@ -1,18 +1,13 @@
-**Transponder Snails**
-
 [[Home]]
 
-**Basics**
+**Snails**
 - [[Snails]]
-- [[Calling]]
 
-**Advanced Systems**
+**Calling**
+- [[Calling]]
 - [[Tapping Calls (Black Transponder Snail)]]
 - [[Protecting Calls (White Transponder Snail)]]
 
-**Customization**
-- [[Curios Support]]
-- [[Crafting]]
-
-**Reference**
+**Utility**
 - [[Config]]
+- [[Curios Support]]
