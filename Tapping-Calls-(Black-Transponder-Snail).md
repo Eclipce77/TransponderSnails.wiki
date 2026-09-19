@@ -12,7 +12,7 @@ While tapping, moving around (walking, running, even crouching) with a *held* Ad
 
 Being intentionally sneaky pays off — participants in a tapped call may get faint audio cues that something is off, and being far away from them makes those cues even harder to notice.
 
-For exact ranges by snail type, see the [[Home]] page. To stop someone from tapping your calls, see [[Protecting Calls|White-Transponder-Snail]].
+For exact ranges by snail type, see the [[Home]] page. To stop someone from tapping your calls, see [[Protecting Calls (White Transponder Snail)]].
 
 ---
 
@@ -23,6 +23,6 @@ Wire behaves similarly to Redstone dust — it has no collision, carries a signa
 Use it to:
 
 - **Extend a placed Adult Black Transponder Snail's tapping range**, by connecting it through wire to a vertical stack of Lightning Rods.
-- **Connect a Transponder Snail with Transmitter to a White Transponder Snail** for call protection — see [[Protecting Calls|White-Transponder-Snail]].
+- **Connect a Transponder Snail with Transmitter to a White Transponder Snail** for call protection — see [[Protecting Calls (White Transponder Snail)]].
 
 For range boosting, each Lightning Rod in the stack adds range, up to a maximum (see [[Home]] for exact numbers). The stack needs a clear, unobstructed view of the sky — if it's blocked nearby or buried underground, the connection fails and you'll get a message telling you the connection is blocked.
