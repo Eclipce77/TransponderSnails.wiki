@@ -1,3 +1,35 @@
+Advanced usage of mod functions
+## Managing Snail Numbers
+ 
+Numbers are normally random and permanent: a snail gets one the first time it's activated, and the mod's registry keeps track of which numbers are taken so the auto-generator never hands out a duplicate. Server owners have two ways to override that.
+ 
+### The `/snailnumber` Command
+ 
+This is the safe, built-in way to inspect and manage the number pool. The base command requires permission level 2; `remove` requires level 3; `clear` requires level 4.
+ 
+- `/snailnumber list [page]` — lists every currently assigned number, paginated.
+- `/snailnumber stats` — shows how many numbers are assigned vs. still available.
+- `/snailnumber lookup <number>` — shows which snail currently owns a number.
+- `/snailnumber find <player>` — lists every snail number a specific player owns.
+- `/snailnumber remove <number>` — frees a number by removing its current assignment. This is how you make an already-taken (and therefore normally excluded) number available again.
+- `/snailnumber clear` — wipes **every** assignment on the server. It asks for confirmation (`/snailnumber clear Y` to confirm, `/snailnumber clear N` to cancel) within 30 seconds. This affects every player's snails at once — use with real caution.
+- `/snailnumber help` — prints this list in-game.
+### Forcing a Specific Number onto a Snail
+ 
+To hand someone a snail with a chosen number — including one that's currently excluded from random assignment because it's already taken — combine the command above with the NBT technique from earlier on this page:
+ 
+1. If the number you want is already assigned to another snail, free it first:
+```
+   /snailnumber remove 1234
+```
+2. Give the new snail that number directly, along with a made-up ID so the game treats it as already-activated instead of generating a fresh number the first time it's used:
+```
+   /give @s transpondersnails:transponder_snail{cached_snail_number:1234,snail_uuid:[I;0,0,0,1234]}
+```
+   Any unused ID works for the `snail_uuid` value — it just needs to be one no real snail already has.
+ 
+This guarantees what's shown on that specific item right away. Since incoming calls are routed by checking the registry for who owns a number, it's worth confirming with `/snailnumber lookup <number>` that nothing else currently has a claim on it, so you don't end up with two snails quietly sharing the same number.
+
 ## NBT Modifiers
  
 Beyond right-click dyeing, a snail's colors are also just NBT data, so you can set them directly with commands — handy for handing out a snail with a specific look, or fixing one that ended up wrong.
