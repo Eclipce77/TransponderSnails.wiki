@@ -1,5 +1,3 @@
-# Den Den Mushi
-
 The base creatures raised throughout the mod, and the source of every Transponder Snail — see [[Crafting]].
 
 ## Den Den Mushi
