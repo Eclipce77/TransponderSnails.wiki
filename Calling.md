@@ -6,19 +6,19 @@
 The basic placeable calling device. Right-click it to open the dialing screen. When you first activate a snail (block or handheld), it's automatically assigned a permanent call number — check the item's tooltip to see your number.
 
 ### Transponder Snail with Transmitter (Block)
-A variant of the placeable Transponder Snail that supports being wired to a White Transponder Snail for call protection — see [[Protecting Calls|White-Transponder-Snail]].
+A variant of the placeable Transponder Snail that supports being wired to a White Transponder Snail for call protection — see [[Protecting Calls (White Transponder Snail)]].
 
 ### Black Transponder Snail (Item)
-A handheld snail used for eavesdropping on other players' calls instead of making your own. See [[Tapping Calls|Black-Transponder-Snail]].
+A handheld snail used for eavesdropping on other players' calls instead of making your own. See [[Tapping Calls (Black Transponder Snail)]].
 
 ### Baby Black Transponder Snail (Item)
 A smaller, shorter-range version of the Black Transponder Snail. Works the same way, just with less reach.
 
 ### Portable Black Transponder Snail
-A wrist-worn version of the Baby Black Transponder Snail — see [[Curios Support|Curios-Support]]. Functions identically while equipped, just without needing a hand free.
+A wrist-worn version of the Baby Black Transponder Snail — see [[Curios Support]]. Functions identically while equipped, just without needing a hand free.
 
 ### White Transponder Snail (Block)
-A placeable block that protects nearby calls from being tapped. See [[Protecting Calls|White-Transponder-Snail]].
+A placeable block that protects nearby calls from being tapped. See [[Protecting Calls (White Transponder Snail)]].
 
 ---
 
@@ -34,4 +34,4 @@ A placeable block that protects nearby calls from being tapped. See [[Protecting
 
 You can't call your own snail, and calling a number that's already busy will let you know instead of connecting.
 
-Worried about someone listening in? See [[Protecting Calls|White-Transponder-Snail]].
+Worried about someone listening in? See [[Protecting Calls (White Transponder Snail)]].
