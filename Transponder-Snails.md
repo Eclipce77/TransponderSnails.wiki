@@ -1,5 +1,3 @@
-# Transponder Snails
-
 The crafted calling devices used throughout the mod — every one of these is built from a Den Den Mushi (see [[Crafting]]).
 
 ## Transponder Snail
