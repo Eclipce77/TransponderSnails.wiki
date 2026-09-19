@@ -13,6 +13,7 @@ Right-click a tamed Den Den Mushi, or a placed Transponder Snail block, with any
 
 ### Crafting Table Dyeing
 Place a snail item together with a dye in a crafting table. You'll get the same snail back, with a new shell color.
+(Note: For Baby Black Transponder Snails, where the dye is placed in the crafting table, will change whether the Shell or Band is dyed)
 
 ## What Changes (and What Doesn't)
 Dyeing only recolors the **shell**. A snail's body color — and, for snails that have one, its band color — stays exactly as it was. Nothing else about the snail (its call number, its type, its function) is affected.
