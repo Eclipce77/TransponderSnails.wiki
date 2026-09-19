@@ -13,6 +13,7 @@
 <li><strong>[[Protecting Calls (White Transponder Snail)]]</strong> — Blocking tapping</li>
 
 <li><strong>[[Config]]</strong> — Server & Client settings</li>
+<li><strong>[[Advanced]]</strong> — Advanced usage of the mods functions</li>
 <li><strong>[[Curios Support]]</strong> — (optional) Curios additions</li>
 </ul></body></html><!--EndFragment-->
 </body>
