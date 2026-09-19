@@ -1,5 +1,3 @@
-# Tapping Calls — The Black Transponder Snail
-
 Holding an open Black Transponder Snail near an active call lets you secretly listen in.
 
 1. **Open the snail.** If there's a call happening within range, you'll see a "Searching for call…" message. If nothing is in range, you'll be told there's no call nearby.
