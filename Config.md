@@ -1,4 +1,4 @@
-## Server Config (transpondersnails-server.toml)
+## Server Config _(transpondersnails-server.toml)_
 
 Server owners can adjust:
 
@@ -9,7 +9,7 @@ Server owners can adjust:
 
 See [[Home]] for the default range values these settings control.
 
-## Client Config (transpondersnails-client.toml)
+## Client Config _(transpondersnails-client.toml)_
 
 Each player can independently set:
 
