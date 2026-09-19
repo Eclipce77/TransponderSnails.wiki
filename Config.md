@@ -1,8 +1,4 @@
-# Config
-
-The mod's settings are split into two groups: **server settings**, which apply to everyone on the world/server, and **client settings**, which are personal to each player and don't affect anyone else.
-
-## Server Config
+## Server Config (transpondersnails-server.toml)
 
 Server owners can adjust:
 
@@ -13,7 +9,7 @@ Server owners can adjust:
 
 See [[Home]] for the default range values these settings control.
 
-## Client Config
+## Client Config (transpondersnails-client.toml)
 
 Each player can independently set:
 
