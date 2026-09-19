@@ -10,7 +10,7 @@
 
 <li><strong>[[Calling]]</strong> — Basics of Calling & How to make a call</li>
 <li><strong>[[Tapping Calls (Black Transponder Snail)]]</strong> — Tapping, wireing & lightning Rod network</li>
-<li><strong>[[Protecting Calls|White-Transponder-Snail]]</strong> — Blocking tapping</li>
+<li><strong>[[Protecting Calls (White Transponder Snail)]]</strong> — Blocking tapping</li>
 
 <li><strong>[[Config]]</strong> — Server & Client settings</li>
 <li><strong>[[Curios Support]]</strong> — (optional) Curios additions</li>
