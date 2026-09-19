@@ -2,10 +2,6 @@
 
 Every snail in the mod can have its shell recolored, whether it's still a creature or already crafted into a calling device.
 
-## What Can Be Dyed
-- Every [[Den Den Mushi]] variant, as a living creature.
-- Every [[Transponder Snails|Transponder Snails]] item and block.
-
 ## How to Dye
 
 ### Right-Click Dyeing
