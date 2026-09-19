@@ -7,8 +7,6 @@ Server owners can adjust:
 - Black Transponder Snail interception ranges (baby, adult held, and adult wired min/max).
 - Spawn rates, group sizes, allowed dimensions, and allowed biomes for each creature, plus the ability to disable any of them entirely.
 
-See [[Home]] for the default range values these settings control.
-
 ## Client Config _(transpondersnails-client.toml)_
 
 Each player can independently set:
