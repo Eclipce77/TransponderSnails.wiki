@@ -1,5 +1,3 @@
-# Calling
-
 ## Making a Call
 
 ### 1. **Get your number** 
