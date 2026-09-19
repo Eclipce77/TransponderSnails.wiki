@@ -1,5 +1,3 @@
-# Dyeing Snails
-
 EVERY snail in the mod can have its shell recolored, whether it's still a creature or already crafted into a calling device.
 
 ## How to Dye
