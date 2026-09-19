@@ -1,7 +1,10 @@
 [[Home]]
 
 **Snails**
-- [[Snails]]
+- [[Den Den Mushi]]
+- [[Transponder Snails]]
+- [[Dyeing Snails]]
+- [[Crafting]]
 
 **Calling**
 - [[Calling]]
