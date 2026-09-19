@@ -1,5 +1,7 @@
 Advanced usage of mod functions
-## Managing Snail Numbers
+
+
+# Managing Snail Numbers
  
 Numbers are normally random and permanent: a snail gets one the first time it's activated, and the mod's registry keeps track of which numbers are taken so the auto-generator never hands out a duplicate. Server owners have two ways to override that.
  
@@ -30,7 +32,9 @@ To hand someone a snail with a chosen number — including one that's currently 
  
 This guarantees what's shown on that specific item right away. Since incoming calls are routed by checking the registry for who owns a number, it's worth confirming with `/snailnumber lookup <number>` that nothing else currently has a claim on it, so you don't end up with two snails quietly sharing the same number.
 
-## NBT Modifiers
+# NBT
+
+## NBT Dyeing
  
 Beyond right-click dyeing, a snail's colors are also just NBT data, so you can set them directly with commands — handy for handing out a snail with a specific look, or fixing one that ended up wrong.
  
