@@ -1,6 +1,6 @@
 # Crafting
 
-Recipes for building your own calling devices from scratch. Recipe images will go in the spaces below — until then, check your recipe book, JEI, or REI in-game for exact layouts.
+Recipes for building your own calling devices from scratch.
 
 Just made one? See [[Dyeing Snails]] to give it some color.
 
