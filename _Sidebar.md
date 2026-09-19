@@ -13,4 +13,5 @@
 
 **Utility**
 - [[Config]]
+- [[Advanced]]
 - [[Curios Support]]
