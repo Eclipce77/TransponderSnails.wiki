@@ -4,7 +4,7 @@ Beyond right-click dyeing, a snail's colors are also just NBT data, so you can s
  
 ### Den Den Mushi (creature)
  
-Target the entity and merge in `BodyColor` (a full RGB integer) and/or `ShellColor` (a dye ID, 0–15):
+Target the entity and merge in `BodyColor` (HEX Color value) and/or `ShellColor` (a dye ID, 0–15):
  
 ```
 /data merge entity @e[type=transpondersnails:den_den_mushi,limit=1,sort=nearest] {BodyColor:16750848,ShellColor:5}
