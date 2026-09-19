@@ -2,7 +2,6 @@
 <!--StartFragment--><html><head></head><body><h1>Transponder Snails</h1>
 <p>A One Piece–inspired communication mod. Raise and dye your own Den Den Mushi, craft them into Transponder Snails, and call other players across the world using real voice chat — complete with authentic phone-call audio, wiretapping, and more.</p>
 <h2>Quick Reference</h2>
-<h3>Black Transponder Snail ranges</h3>
 
 <h2>Explore the Wiki</h2>
 <ul>
