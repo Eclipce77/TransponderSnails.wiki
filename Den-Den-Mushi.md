@@ -13,8 +13,8 @@ A rarer variant that leads into the White Transponder Snail line. Behaves like a
 A purely cosmetic variant with the same behavior and breeding as the base Den Den Mushi, distinguished by a set of horns on its shell.
 
 ## Where to Find Them
-- Den Den Mushi spawn naturally on land, typically near forests, jungles, and beaches.
-- Also obtainable via spawn eggs in Creative mode.
-- Server owners can adjust spawn rates and locations — see [[Config]].
+- Den Den Mushi spawn naturally most any where on land, but more frequently around forests, jungles, and beaches.
+- White Den Den Mushi spawn the same places as normal Den Den Mushi, but usually at a significantly lower chance
+- Server owners can adjust Den Den Mushi spawn rates and locations — see [[Config]].
 
 Want to recolor one? See [[Dyeing Snails|Dyeing-Snails]].
