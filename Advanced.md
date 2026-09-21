@@ -175,7 +175,7 @@ Good to know:
 
 To hand someone a snail with a chosen number — including one that's currently excluded from random assignment because it's already taken — combine the command above with an NBT `/give`:
 
-1. If the number you want is already assigned to another snail, free it first. Note that this resets that snail — it will register a new number the next time it's used (see [[Removing Numbers](https://github.com/Eclipce77/TransponderSnails/wiki/Advanced/_edit#removing-numbers)](#removing-numbers)):
+1. If the number you want is already assigned to another snail, free it first. Note that this resets that snail — it will register a new number the next time it's used (see [[Removing Numbers](https://github.com/Eclipce77/TransponderSnails/wiki/Advanced/#removing-numbers)]):
 
    ```
    /snailnumber remove 1234
