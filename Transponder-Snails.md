@@ -19,7 +19,6 @@ A placeable block that protects nearby calls from being tapped. See [[Protecting
 
 ## Where to Find Them
 - Black Transponder Snails and Baby Black Transponder Snails spawn underwater in oceans and rivers, generally at moderate depth.
-- Also obtainable via spawn eggs in Creative mode.
 - Server owners can adjust spawn rates and locations — see [[Config]].
 
 Want to recolor one? See [[Dyeing Snails]].
