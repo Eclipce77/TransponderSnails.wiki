@@ -4,7 +4,7 @@ The crafted calling devices used throughout the mod — every one of these is bu
 ### Transponder Snail (Item/Block)
 The basic placeable calling device. Right-click it to open the dialing screen. When you first activate a snail (block or handheld), it's automatically assigned a "Snail Number" — check the item's tooltip to see your number. See [[Calling]] for how to use it.
 ### Transponder Snail with Transmitter (Block)
-A variant of the placeable Transponder Snail that supports being wired to a White Transponder Snail for call protection — see [[Protecting Calls (White Transponder Snail)]].
+A variant of the placeable Transponder Snail, that uses a transmitter to wire to accessorizes, like a White Transponder Snail for call protection — see [[Protecting Calls (White Transponder Snail)]].
 
 ## Black Transponder Snail
 ### Black Transponder Snail (Item/Block)
