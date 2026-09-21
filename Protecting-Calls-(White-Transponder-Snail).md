@@ -1,4 +1,4 @@
-If you're worried about being tapped, wire a White Transponder Snail to your Transponder Snail with Transmitter (see the Wire & Lightning Rod Network section on the [[Tapping Calls (Black Transponder Snail)]] page).
+If you're worried about being tapped, wire a White Transponder Snail to your Transponder Snail with Transmitter (see the Wire & Lightning Rod Network section on the [[Wireing]] page).
 
 - Protection only covers **your side** of the call — if someone else on the call isn't protected, they can still be tapped individually.
 - If a Black Transponder Snail tries to tap a protected call, the tap still "connects," but the interceptor only hears quiet, looping static instead of your conversation.
