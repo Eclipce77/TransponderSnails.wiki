@@ -30,5 +30,9 @@ A wrist-worn version of the Baby Black Transponder Snail — see [[Curios Suppor
 ## White Transponder Snail (Block)
 A placeable block that protects nearby calls from being tapped. See [[Protecting Calls (White Transponder Snail)]].
 
+
+***
+
+
 Want to find a snail? See [[Den Den Mushi]].
 Want to recolor one? See [[Dyeing Snails]].
