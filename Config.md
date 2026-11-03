@@ -19,5 +19,7 @@ Each player can independently set:
 
 Client settings can be changed from the mod's options screen in the Mods menu, and don't require a server restart or affect other players.
 
-## _(LEGACY) Spawn Sections Renamed_
+***
+
+### _(LEGACY) Spawn Sections Renamed_
 The Black and Baby Black snails' spawn settings now live in sections named after the creatures (`black_den_den_mushi` and `baby_black_den_den_mushi`). Server owners who had customised the old Black Transponder Snail spawn sections should re-apply those changes in the new ones; a snail that was disabled in the old list stays disabled.
