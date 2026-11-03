@@ -17,7 +17,7 @@ The projector snail. It has a snail number like a phone snail and can call or be
 The camera snail. It streams what it sees to any projector snail that tunes in.
 
 ## Horned Transponder Snail (Item/Block)
-A jammer: switch it on and nearby calls fill with static. See [[Horned Snails (Jamming)]].
+A jammer: switch it on and nearby calls fill with static. See [[Jamming (Horned Transponder Snail)]].
 
 ## Black Transponder Snail
 ### Black Transponder Snail (Item/Block)
@@ -28,7 +28,7 @@ A smaller, shorter-range version of the Black Transponder Snail. Works the same 
 A wrist-worn version of the Baby Black Transponder Snail — see [[Curios Support]]. Functions identically while equipped, just without needing a hand free.
 
 ## White Transponder Snail (Block)
-A placeable block that protects nearby calls from being tapped. See [[Protecting Calls (White Transponder Snail)]].
+A place-able block that protects nearby calls from being tapped. See [[Protecting Calls (White Transponder Snail)]].
 
 
 ***
