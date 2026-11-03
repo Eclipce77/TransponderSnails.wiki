@@ -3,6 +3,8 @@
 **Snails**
 - [[Den Den Mushi]]
 - [[Transponder Snails]]
+- [[Visual Snails]]
+- [[Horned Snails (Jamming)]]
 - [[Crafting]]
 - [[Dyeing Snails]]
 
