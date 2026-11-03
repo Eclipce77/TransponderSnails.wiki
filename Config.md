@@ -5,7 +5,7 @@ Server owners can adjust:
 - Calling ranges (interaction range, ring timeout, and voice range for both placed and handheld snails).
 - Whether the phone-style audio filter is applied to calls.
 - Black Transponder Snail interception ranges (baby, adult held, and adult wired min/max).
-- Horned Den Den Mushi jamming: range, extra range per Lightning Rod, maximum range, creature range and fade time — see [[Horned Snails (Jamming)]].
+- Horned Den Den Mushi jamming: range, extra range per Lightning Rod, maximum range, creature range and fade time — see [[Jamming (Horned Transponder Snail)]].
 - Video call limits for Visual snails: maximum resolution, frame rate, view distance, screen size, how many calls run at once, and the relay for far-away cameras — see [[Visual Snails]].
 - Spawn rates, group sizes, allowed dimensions, and allowed biomes for each creature, plus the ability to disable any of them entirely.
 
