@@ -11,7 +11,7 @@
 - [[Wireing]]
 - [[Tapping Calls (Black Transponder Snail)]]
 - [[Protecting Calls (White Transponder Snail)]]
-- [[Horned Snails (Jamming)]]
+- [[Jamming (Horned Transponder Snail)]]
 - [[Visual Snails]]
 
 **Utility**
