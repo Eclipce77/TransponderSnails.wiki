@@ -10,9 +10,19 @@ While tapping, moving around (walking, running, even crouching) with a *held* Ad
 
 Being intentionally sneaky pays off — participants in a tapped call may get faint audio cues that something is off, and being far away from them makes those cues even harder to notice.
 
+## Tapping Video Calls and Streams
+A placed Black Transponder Snail can also tap **video calls and camera streams** if it is wired to a Visual Transponder Snail with Transmitter — that snail becomes its screen. See [[Visual Snails]]. Tapping and switching work the same way; crouch + right-click switches to the next signal in range, and a stream or call nearer than any phone call is picked first. Calls are shown as a split screen, one half per end. The sound comes to you as usual; the picture shows on the screen for anyone nearby. Neither side can tell. A private stream can still be tapped.
+
+A screen wired to a Black Transponder Snail only displays; it can't dial or tune, and calls to its number bounce.
+
+Jamming makes taps worse as well — you hear the same static the callers do ([[Horned Snails (Jamming)]]).
+
 Snail | Mode | Range
 -- | -- | --
 Baby Black Transponder Snail | Handheld | ~50 blocks
 Portable Black Transponder Snail | Worn (Curios) | ~50 blocks
 Adult Black Transponder Snail | Held | ~75 blocks (breaks if you move)
 Adult Black Transponder Snail | Placed, wired | 100–400 blocks (scales with Lightning Rods)
+
+(Black Transponder Snail ranges can be changed via config — see [[Config]])
+You get a Black Transponder Snail by crafting a Black Den Den Mushi item — see [[Crafting]].
