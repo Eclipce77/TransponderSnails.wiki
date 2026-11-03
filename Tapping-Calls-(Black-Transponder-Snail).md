@@ -15,7 +15,7 @@ A placed Black Transponder Snail can also tap **video calls and camera streams**
 
 A screen wired to a Black Transponder Snail only displays; it can't dial or tune, and calls to its number bounce.
 
-Jamming makes taps worse as well — you hear the same static the callers do ([[Horned Snails (Jamming)]]).
+Jamming makes taps worse as well — you hear the same static the callers do ([[Jamming (Horned Transponder Snail)]]).
 
 Snail | Mode | Range
 -- | -- | --
