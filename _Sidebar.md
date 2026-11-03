@@ -3,8 +3,6 @@
 **Snails**
 - [[Den Den Mushi]]
 - [[Transponder Snails]]
-- [[Visual Snails]]
-- [[Horned Snails (Jamming)]]
 - [[Crafting]]
 - [[Dyeing Snails]]
 
@@ -13,6 +11,8 @@
 - [[Wireing]]
 - [[Tapping Calls (Black Transponder Snail)]]
 - [[Protecting Calls (White Transponder Snail)]]
+- [[Horned Snails (Jamming)]]
+- [[Visual Snails]]
 
 **Utility**
 - [[Config]]
