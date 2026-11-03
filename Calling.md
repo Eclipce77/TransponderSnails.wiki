@@ -15,6 +15,12 @@ Players standing near a *placed* Transponder Snail during an active call can hea
 ### 7. **Hang up** 
 Right Click the snail to end the call. (NOTE: Calls will also end automatically after either: 30 seconds of now answering, A long period of silence, or if a caller leaves the game mid-call)
 
+Calls keep going when you place the snail you're talking on, pick it up, or break it, so you can walk off with the call. A call ends if you die. Creatures named "Gary" ring and hang up with a sound of their own.
+
+**Two networks:** phone snails (Transponder Snails) can only call other phone snails. Visual Transponder Snails have numbers from the same pool, but only call visual snails — see [[Visual Snails]]. Dialing the wrong kind plays the busy tone and tells you the call bounced.
+
 You can't call your own snail, and calling a number that's already busy will say so instead of connecting.
 
 Worried about someone listening in? See [[Protecting Calls (White Transponder Snail)]].
+
+**Jammed?** Static in a call means a Horned snail is nearby — see [[Jamming (Horned Transponder Snail)]].
