@@ -42,7 +42,7 @@ Bigger screens are possible the further the snail is from a wall. The largest si
 ## Tapping and Protecting
 - A Visual Transponder Snail with Transmitter **wired to a Black Transponder Snail** becomes its screen for tapping video calls and streams (split screen for calls). That snail then only displays. See [[Tapping Calls (Black Transponder Snail)]].
 - A Visual Transponder Snail with Transmitter **wired to a White Transponder Snail** is protected: tappers see static. See [[Protecting Calls (White Transponder Snail)]].
-- A Horned snail's jamming also dissolves the picture into static: [[Horned Snails (Jamming)]].
+- A Horned snail's jamming also dissolves the picture into static: [[Jamming (Horned Transponder Snail)]].
 
 ## Performance
 Video is drawn on each player's computer. If it costs you frame rate, lower the video settings on the client config; server owners can set limits too. Both are listed on the [[Config]] page. By default, distant and small screens drop in quality automatically.
