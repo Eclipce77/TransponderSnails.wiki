@@ -1,22 +1,4 @@
-<html><body>
-<!--StartFragment--><html><head></head><body><p>Advanced usage of mod functions</p>
-<h1>Managing Snail Numbers</h1>
-<p>Numbers are normally random and permanent: a snail gets one the first time it's activated, and the mod's registry keeps track of which numbers are taken so the auto-generator never hands out a duplicate. Server owners have two ways to override that: the <code>/snailnumber</code> command, and setting a number by hand with NBT.</p>
-<h2>The <code>/snailnumber</code> Command</h2>
-<p>The built-in, safe way to inspect and manage the number pool — and to see who has been calling whom. <strong>Every subcommand works from the server console as well as in chat.</strong> Numbers are always four digits, 1000–9999.</p>
-
-Permission | Commands
--- | --
-Level 2 | find, help, history, list, logs, lookup, stats
-Level 3 | remove <number>
-Level 4 | remove all (and its confirm / cancel)
-
-
-<h3>Checking What's Already There</h3>
-<p>To see a snail's current NBT before changing it, hover over the item and press <strong>F3+H</strong> for advanced tooltips, or use <strong>F3+I</strong> to copy its full data to your clipboard. For a placed block, <code>/data get block &lt;x&gt; &lt;y&gt; &lt;z&gt;</code> prints its stored data to chat.</p>
-<p>Only the color tags above are meant to be edited by hand. The call number shown in a snail's tooltip is generated and tracked by the mod's own registry — editing it directly through NBT can leave the tooltip out of sync with what the snail is actually registered as, so it's best left alone.</p></body></html><!--EndFragment-->
-</body>
-</html>Advanced usage of mod functions
+Advanced usage of mod functions
 
 
 # Managing Snail Numbers
@@ -93,13 +75,14 @@ A "use" means placing a call from the snail, or answering a call it received.
 
 | Result | Meaning |
 |---|---|
-| ✔ answered | The snails connected. If the call ended any way other than a normal hang-up, the reason follows in brackets: inactivity, player left, snail removed, number removed, or server stop. |
+| ✔ answered | The snails connected. If the call ended any way other than a normal hang-up, the reason follows in brackets: inactivity, player left, player died, snail removed, number removed, or server stop. |
 | ✘ missed | It rang until the ring timeout and nobody answered |
 | ✘ rejected | The receiving side declined it |
 | ✘ cancelled | The caller hung up, or left the game, before it was answered |
 | ✘ busy | The target was already in a call |
 | ✘ unreachable | The number exists, but nobody could be rung — the snail wasn't loaded, or wasn't being carried by an online player |
 | ✘ no such number | The dialed number isn't assigned to any snail |
+| ✘ bounced | A phone snail dialed a visual snail, or the other way round. See [[Visual Snails]] |
 | ✘ failed | It ended before connecting for another reason, such as the snail being broken while it rang |
 | ● ringing / in call | Still in progress |
 
@@ -145,7 +128,11 @@ Everything above runs from the server console with no player needed, including t
 
 Players see the symbol layout shown in the examples. The console shows the same information, using symbols only if its output can display them, and plain text otherwise (for example `Placed at minecraft:overworld 120 64 -300` instead of `⌂ placed  ⌖ …`). Nothing is bold, and nothing relies on hover text. If your console picks the wrong style, add `-Dtranspondersnails.console=unicode` or `-Dtranspondersnails.console=ascii` to the server's JVM arguments to force one.
 
-### Quick Recipes
+### Phone and Visual Snail Numbers
+
+Phone snails and Visual Transponder Snails share the same pool of numbers, and each number belongs to one **kind**. `find`, `lookup`, `list` and `stats` say which kind a number is (phone or visual). `remove <number>` works on either kind. `remove all` can be limited to one kind: `remove all phone` or `remove all visual` — it still asks you to confirm first, and only removes what that request covered. Visual Transmission (camera) snails have no number.
+
+### Quick Functions
 
 - **Where is snail #4821?** — `/snailnumber find 4821`
 - **A player says their snail stopped working** — `/snailnumber history <number>` shows whether calls to it are being missed, rejected, or never reaching it, and `/snailnumber lookup <number>` shows who has been using it.
@@ -175,7 +162,7 @@ Good to know:
 
 To hand someone a snail with a chosen number — including one that's currently excluded from random assignment because it's already taken — combine the command above with an NBT `/give`:
 
-1. If the number you want is already assigned to another snail, free it first. Note that this resets that snail — it will register a new number the next time it's used (see [[Removing Numbers](https://github.com/Eclipce77/TransponderSnails/wiki/Advanced/#removing-numbers)]):
+1. If the number you want is already assigned to another snail, free it first. Note that this resets that snail — it will register a new number the next time it's used (see [Removing Numbers](#removing-numbers)):
 
    ```
    /snailnumber remove 1234
@@ -194,39 +181,47 @@ This guarantees what's shown on that specific item right away. Since incoming ca
 # NBT
 
 ## NBT Dyeing
- 
+
 Beyond right-click dyeing, a snail's colors are also just NBT data, so you can set them directly with commands — handy for handing out a snail with a specific look, or fixing one that ended up wrong.
- 
+
 ### Den Den Mushi (creature)
- 
+
 Target the entity and merge in `BodyColor` (HEX Color value) and/or `ShellColor` (a dye ID, 0–15):
- 
+
 ```
 /data merge entity @e[type=transpondersnails:den_den_mushi,limit=1,sort=nearest] {BodyColor:16750848,ShellColor:5}
 ```
- 
+
 ### Snail Items (handheld or in your inventory)
- 
+
 Give yourself one pre-colored using `/give` with the same tags:
- 
+
 ```
 /give @s transpondersnails:black_transponder_snail{ShellColor:5}
 ```
- 
+
 The Portable Black Transponder Snail also has a separate `BandColor` (also a dye ID, 0–15) for its wrist strap, independent of the shell.
- 
+
+The Black Den Den Mushi and Baby Black Den Den Mushi *items* keep their shell in a lowercase `shell_color` tag instead:
+
+```
+/give @s transpondersnails:black_den_den_mushi{shell_color:5}
+```
+
+The creatures can be targeted with `type=transpondersnails:black_den_den_mushi` and `type=transpondersnails:baby_black_den_den_mushi`.
+
 ### Placed Transponder Snail Blocks
- 
+
 Once a Transponder Snail is placed, target the block position instead:
- 
+
 ```
 /data merge block ~ ~ ~ {shell_color:5}
 ```
- 
+
 Note the lowercase `shell_color` here — placed blocks store this tag a little differently from items and creatures. If a command doesn't seem to take effect, that's the first thing to check.
- 
+
 ### Dye Color IDs
- 
+
 | ID | Color | ID | Color |
 |---|---|---|---|
 | 0 | White | 8 | Light Gray |
@@ -237,9 +232,9 @@ Note the lowercase `shell_color` here — placed blocks store this tag a little 
 | 5 | Lime | 13 | Green |
 | 6 | Pink | 14 | Red |
 | 7 | Gray | 15 | Black |
- 
+
 ### Checking What's Already There
- 
+
 To see a snail's current NBT before changing it, hover over the item and press **F3+H** for advanced tooltips, or use **F3+I** to copy its full data to your clipboard. For a placed block, `/data get block <x> <y> <z>` prints its stored data to chat.
- 
+
 Only the color tags above are meant to be edited by hand. The call number shown in a snail's tooltip is generated and tracked by the mod's own registry — editing it directly through NBT can leave the tooltip out of sync with what the snail is actually registered as, so it's best left alone.
