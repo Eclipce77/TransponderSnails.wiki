@@ -233,6 +233,8 @@ Note the lowercase `shell_color` here — placed blocks store this tag a little 
 | 6 | Pink | 14 | Red |
 | 7 | Gray | 15 | Black |
 
+> Same as the minecraft default values
+
 ### Checking What's Already There
 
 To see a snail's current NBT before changing it, hover over the item and press **F3+H** for advanced tooltips, or use **F3+I** to copy its full data to your clipboard. For a placed block, `/data get block <x> <y> <z>` prints its stored data to chat.
