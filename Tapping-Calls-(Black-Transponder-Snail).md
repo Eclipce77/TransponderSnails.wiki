@@ -17,6 +17,8 @@ A screen wired to a Black Transponder Snail only displays; it can't dial or tune
 
 Jamming makes taps worse as well — you hear the same static the callers do ([[Jamming (Horned Transponder Snail)]]).
 
+## Call Interception Ranges
+
 Snail | Mode | Range
 -- | -- | --
 Baby Black Transponder Snail | Handheld | ~50 blocks
@@ -24,5 +26,6 @@ Portable Black Transponder Snail | Worn (Curios) | ~50 blocks
 Adult Black Transponder Snail | Held | ~75 blocks (breaks if you move)
 Adult Black Transponder Snail | Placed, wired | 100–400 blocks (scales with Lightning Rods)
 
-(Black Transponder Snail ranges can be changed via config — see [[Config]])
-You get a Black Transponder Snail by crafting a Black Den Den Mushi item — see [[Crafting]].
+> (Black Transponder Snail ranges can be changed via config — see [[Config]])
+
+#### You get a Black Transponder Snail by crafting a Black Den Den Mushi item — see [[Crafting]].
