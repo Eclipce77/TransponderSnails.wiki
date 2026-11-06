@@ -4,6 +4,7 @@
 Right-click your Transponder Snail (block or handheld) for the first time to activate it — your snail will be assigned a 4 Digit "Snail Number", shown in the call screen and the snails tooltip.
 ### 2. **Dial** 
 Open the dial screen (right click on snail), and enter the number you want to call using the on-screen keypad (or numpad if enabled in config), and press the dial button.
+<img width="1280" height="720" alt="2026-11-05_23 40 06" src="https://github.com/user-attachments/assets/8fd5282b-f61a-485e-816f-feca75d3fc40" />
 ### 3. **Ring** 
 The target snail will start ringing. (If it's a placed block, anyone nearby will hear it ring too)
 ### 4. **Answer** 
