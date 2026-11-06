@@ -10,6 +10,7 @@ Both come with or without a **Transmitter**. Only the version *with* Transmitter
 
 ## Video Calls
 - Right-click a placed Visual Transponder Snail to open the dial screen. It's the same keypad as a phone snail; a visual snail gets its own number the first time it's used, and keeps it when you pick it up and place it again (see [[Calling]]).
+<img width="1280" height="720" alt="2026-11-05_23 39 42" src="https://github.com/user-attachments/assets/dc073eb8-4c3d-451d-bcc1-3bb43790ca83" />
 - Phone snails and visual snails are **two separate networks**. Dialing the wrong kind plays the busy tone and tells you the call bounced.
 - The other snail has to be loaded, in the same dimension and within 64 blocks, because your game draws the picture from its surroundings.
 - Right-click a ringing snail to answer and right-click again to hang up.
@@ -26,10 +27,13 @@ The Visual Transmission Transponder Snail works like a TV camera:
 - Streams switch off when the server restarts.
 
 ### Private Streams
-Crouch + right-click a camera and set its **Visibility** to *Private (invite only)*. Then add the snail numbers of the Visual Transponder Snails that may watch (up to 32). Others can't see it in their list at all. Invited streams show in **orange**. Removing a number or going private disconnects anyone not invited. A Black Transponder Snail can still tap a private stream.
+Crouch + right-click a camera and set its **Visibility** to *Private (invite only)*. 
+<img width="1280" height="720" alt="2026-11-05_23 41 49" src="https://github.com/user-attachments/assets/cb7a9e40-c9f2-4e2c-916e-e1c1149df73b" />
+Then add the snail numbers of the Visual Transponder Snails that may watch (up to 32). Others can't see it in their list at all. Invited streams show in **orange**. Removing a number or going private disconnects anyone not invited. A Black Transponder Snail can still tap a private stream.
 
 ## Projector Settings
 Crouch + right-click an idle projector to open its settings.
+<img width="1280" height="720" alt="2026-11-05_23 40 30" src="https://github.com/user-attachments/assets/9b5d2913-4660-4658-9c26-0094465819e0" />
 - **Four arrows** move the screen left, right, up and down by quarter-block steps, up to 3 blocks each way. Hold to keep moving.
 - **Zoom bar** (left of the panel): click the top half to make the screen bigger and the bottom half to make it smaller. The mouse wheel also zooms. The marker beside the bar shows where you are in the range.
 - **Centre button** puts the screen back in its original position and resets the zoom.
